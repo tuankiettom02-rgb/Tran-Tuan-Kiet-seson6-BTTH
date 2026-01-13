@@ -1,0 +1,14 @@
+h1 {
+    color: peru;
+    text-align: center;
+    background-color: lemonchiffon;
+}
+div {
+    text-align: center;
+    background-color: rgb(233, 188, 9);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+h2 {
+    color: brown;
+}
